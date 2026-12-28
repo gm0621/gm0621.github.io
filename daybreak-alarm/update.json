@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "minSdk": 27,
+  "bytes": 136736,
+  "sha256": "5bbac4516755245458dc1b93c609ed9ebfcf0985c65d6ef0746341e60769f66a",
+  "notes": "新增「檢查更新」。到鬧鐘設定查看新版、下載並交由 Android 確認安裝。更新前會檢查檔案與簽章，保留原有鬧鐘與設定。"
+}
