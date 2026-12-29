@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.1.1",
   "minSdk": 27,
-  "bytes": 136736,
-  "sha256": "5bbac4516755245458dc1b93c609ed9ebfcf0985c65d6ef0746341e60769f66a",
-  "notes": "新增「檢查更新」。到鬧鐘設定查看新版、下載並交由 Android 確認安裝。更新前會檢查檔案與簽章，保留原有鬧鐘與設定。"
+  "bytes": 137068,
+  "sha256": "1adc907bc9a5ca8374b9ca5f4352e59254bc066d4de74a5c6a29e0973222c2ff",
+  "notes": "修正 Android 13 以上首次申請通知權限時可能閃退，以及重新開啟後持續閃退的問題。直接更新即可保留鬧鐘與設定，請勿先解除安裝。"
 }
